@@ -1,7 +1,5 @@
 # Vaishnavi Singh - Professional Portfolio
 
-![Microbiology Portfolio](public/assets/media__1771749130860.png)
-
 A professional, interactive portfolio designed to showcase the work, expertise, and research accomplishments of Vaishnavi Singh, a Microbiology Graduate and Researcher. The design embodies a clean, modern laboratory aesthetic using glass-morphism, fluid animations, and a structured layout to highlight academic and practical achievements.
 
 **Live Site:** [https://vaishnavisinghh.netlify.app/](https://vaishnavisinghh.netlify.app/)
